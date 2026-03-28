@@ -1,0 +1,85 @@
+body {
+  margin: 0;
+  background: #020617;
+  color: #e2e8f0;
+  font-family: "Segoe UI";
+}
+
+.dashboard {
+  padding: 20px;
+}
+
+/* HEADER */
+.header {
+  text-align: center;
+  border-bottom: 1px solid #1e293b;
+  padding-bottom: 10px;
+}
+
+/* GRID LAYOUT */
+.grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  grid-template-rows: auto auto auto;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+/* PANELS */
+.panel {
+  background: #0f172a;
+  padding: 15px;
+  border: 1px solid #1e293b;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,255,0,0.1);
+}
+
+h3 {
+  color: #22c55e;
+}
+
+/* CHAT */
+.chat-panel {
+  grid-row: span 3;
+}
+
+#chat {
+  height: 400px;
+  overflow-y: auto;
+  background: #020617;
+  padding: 10px;
+  border: 1px solid #1e293b;
+}
+
+/* INPUT */
+.input-box {
+  display: flex;
+  margin-top: 10px;
+}
+
+input {
+  flex: 1;
+  padding: 10px;
+  background: #1e293b;
+  border: none;
+  color: white;
+}
+
+button {
+  margin-left: 5px;
+  padding: 10px;
+  background: #22c55e;
+  border: none;
+  cursor: pointer;
+}
+
+/* PANELS */
+#logs {
+  height: 120px;
+  overflow-y: auto;
+}
+
+#missions {
+  list-style: none;
+  padding: 0;
+}

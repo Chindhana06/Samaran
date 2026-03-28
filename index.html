@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>SAMARAN AI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="dashboard">
+
+  <!-- HEADER -->
+  <div class="header">
+    <h1>🛡 SAMARAN AI</h1>
+    <p>Smart Intelligence & Command System</p>
+  </div>
+
+  <!-- MAIN GRID -->
+  <div class="grid">
+
+    <!-- LEFT PANEL -->
+    <div class="panel chat-panel">
+      <h3>💬 Command Console</h3>
+      <div id="chat"></div>
+
+      <div class="input-box">
+        <input id="input" placeholder="Enter command..." />
+        <button onclick="handleInput()">Send</button>
+        <button onclick="startVoice()">🎤</button>
+      </div>
+    </div>
+
+    <!-- RIGHT TOP -->
+    <div class="panel status-panel">
+      <h3>⚡ System Status</h3>
+      <p>Threat Level: <span id="threat">ROUTINE</span></p>
+      <p>Active Mission: <span id="mission">None</span></p>
+      <p>Last Action: <span id="last">None</span></p>
+    </div>
+
+    <!-- RIGHT MIDDLE -->
+    <div class="panel mission-panel">
+      <h3>📅 Missions</h3>
+      <ul id="missions"></ul>
+    </div>
+
+    <!-- RIGHT BOTTOM -->
+    <div class="panel log-panel">
+      <h3>📜 Activity Log</h3>
+      <div id="logs"></div>
+    </div>
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
